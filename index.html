@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lista de Compras</h1>
+        <div class="topo">
+            <input type="text" id="campo-tarefa" placeholder="Digite un item...">
+            <button onclick="adicionarTarefa()">Adicionar</button>
+        </div>
+
+        <div class="filtros">
+            <button onclick="filtrar('todas')">Todas</button>
+            <button onclick="filtrar('pendentes')">Pendentes</button>
+            <button onclick="filtrar('concluidas')">Concluidas</button>
+        </div>
+
+        <ul id="lista"></ul>
+
+        <div class="rodape">
+            <span id="contador">0 pendentes</span>
+            <button onclick="limparConcluidas()">Limpar concluidas</button>
+        </div>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
